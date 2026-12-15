@@ -1,0 +1,13 @@
+node_modules/
+.next/
+data/db/
+test-results/
+playwright-report/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+
+# Outils locaux
+.claude/
+# Fichiers intermédiaires des fiches PDF
+fiches-pdf/*.html

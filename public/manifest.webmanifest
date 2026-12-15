@@ -1,0 +1,10 @@
+{
+  "name": "Civique Prépa — préparation à l'examen civique",
+  "short_name": "Civique Prépa",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#1d3f8f",
+  "lang": "fr",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

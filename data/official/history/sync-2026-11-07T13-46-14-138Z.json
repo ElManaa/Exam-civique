@@ -1,0 +1,124 @@
+{
+ "runAt": "2026-11-07T13:46:14.138Z",
+ "status": "partial-offline",
+ "offline": false,
+ "results": [
+  {
+   "examType": "CR",
+   "status": "unchanged",
+   "message": "Document identique à la version précédente.",
+   "previousCount": 209,
+   "newCount": 209,
+   "diff": {
+    "added": [],
+    "removed": [],
+    "modified": [],
+    "unchanged": 209
+   }
+  },
+  {
+   "examType": "CSP",
+   "status": "unchanged",
+   "message": "Document identique à la version précédente.",
+   "previousCount": 191,
+   "newCount": 191,
+   "diff": {
+    "added": [],
+    "removed": [],
+    "modified": [],
+    "unchanged": 191
+   }
+  },
+  {
+   "examType": "NAT",
+   "status": "offline",
+   "message": "Analyse de la copie locale NAT-2026-11-07.pdf (aucune vérification en ligne effectuée).",
+   "previousCount": 244,
+   "newCount": 244,
+   "diff": {
+    "added": [],
+    "removed": [],
+    "modified": [],
+    "unchanged": 244
+   }
+  }
+ ],
+ "uniqueQuestions": 516,
+ "missingContent": [],
+ "reviewFlags": 0,
+ "links": [
+  {
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000052381620",
+   "ok": false,
+   "status": 403,
+   "error": "403 (protection anti-robot : vérification manuelle requise)"
+  },
+  {
+   "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+   "ok": false,
+   "status": 403,
+   "error": "403 (protection anti-robot : vérification manuelle requise)"
+  },
+  {
+   "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070239",
+   "ok": false,
+   "status": 403,
+   "error": "403 (protection anti-robot : vérification manuelle requise)"
+  },
+  {
+   "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719",
+   "ok": false,
+   "status": 403,
+   "error": "403 (protection anti-robot : vérification manuelle requise)"
+  },
+  {
+   "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665",
+   "ok": false,
+   "status": 403,
+   "error": "403 (protection anti-robot : vérification manuelle requise)"
+  },
+  {
+   "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074228",
+   "ok": false,
+   "status": 403,
+   "error": "403 (protection anti-robot : vérification manuelle requise)"
+  },
+  {
+   "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050",
+   "ok": false,
+   "status": 403,
+   "error": "403 (protection anti-robot : vérification manuelle requise)"
+  },
+  {
+   "url": "https://www.service-public.gouv.fr/",
+   "ok": true,
+   "status": 200
+  },
+  {
+   "url": "https://www.francetravail.fr/",
+   "ok": true,
+   "status": 200
+  },
+  {
+   "url": "https://european-union.europa.eu/index_fr",
+   "ok": true,
+   "status": 200
+  },
+  {
+   "url": "https://www.vie-publique.fr/",
+   "ok": true,
+   "status": 200
+  },
+  {
+   "url": "https://www.education.gouv.fr/calendrier-scolaire-100148",
+   "ok": false,
+   "status": 403,
+   "error": "403 (protection anti-robot : vérification manuelle requise)"
+  },
+  {
+   "url": "https://formation-civique.interieur.gouv.fr/examen-civique/informations-g%C3%A9n%C3%A9rales-sur-lexamen-civique/",
+   "ok": true,
+   "status": 200
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --surface-2: #eef1f8;
+  --text: #121826;
+  --muted: #5b6475;
+  --border: #dfe3ec;
+  --bleu: #1d3f8f;
+  --bleu-soft: #e7edfb;
+  --rouge: #c1272d;
+  --rouge-soft: #fbe9ea;
+  --ok: #157f3b;
+  --ok-soft: #e4f5ea;
+  --warn: #9a6200;
+  --warn-soft: #fff4dc;
+}
+.dark {
+  --bg: #0e1320;
+  --surface: #161d2e;
+  --surface-2: #1d2639;
+  --text: #e8ecf5;
+  --muted: #9aa4b8;
+  --border: #2a3550;
+  --bleu: #8fb0ff;
+  --bleu-soft: #1c2a4d;
+  --rouge: #ff8a8e;
+  --rouge-soft: #3a1c22;
+  --ok: #5fd38b;
+  --ok-soft: #133524;
+  --warn: #ffc65c;
+  --warn-soft: #3a2d10;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-bleu: var(--bleu);
+  --color-bleu-soft: var(--bleu-soft);
+  --color-rouge: var(--rouge);
+  --color-rouge-soft: var(--rouge-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-warn: var(--warn);
+  --color-warn-soft: var(--warn-soft);
+  --font-sans: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  background: var(--bg);
+  color: var(--text);
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.75rem;
+  padding: 0.7rem 1.1rem;
+  font-weight: 600;
+  transition: transform 0.08s ease, background 0.15s ease, opacity 0.15s;
+}
+.btn:active { transform: scale(0.98); }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-primary { background: var(--bleu); color: var(--surface); }
+.dark .btn-primary { color: #0e1320; }
+.btn-ghost { background: var(--surface-2); color: var(--text); }
+.btn-danger { background: var(--rouge); color: #fff; }
+.dark .btn-danger { color: #0e1320; }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.tricolore {
+  height: 4px;
+  background: linear-gradient(90deg, #1d3f8f 0 33.3%, #ffffff 33.3% 66.6%, #c1272d 66.6% 100%);
+}
+:focus-visible {
+  outline: 3px solid var(--bleu);
+  outline-offset: 2px;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.96); opacity: 0.6; }
+  60% { transform: scale(1.02); opacity: 1; }
+  100% { transform: scale(1); }
+}
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+.anim-pop { animation: pop 0.35s ease-out; }
+.anim-shake { animation: shake 0.3s ease-in-out; }
+@media (prefers-reduced-motion: reduce) {
+  .anim-pop, .anim-shake { animation: none; }
+}

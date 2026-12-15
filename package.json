@@ -1,0 +1,41 @@
+{
+  "name": "civique-prep",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plateforme personnelle de préparation à l'examen civique français (CR, CSP, Naturalisation). Non affiliée à l'État.",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "db:seed": "tsx scripts/seed.ts",
+    "sync:official": "tsx scripts/sync-official.ts",
+    "validate": "tsx scripts/validate-content.ts",
+    "coverage:report": "tsx scripts/coverage-report.ts",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "setup": "npm run validate && npm run db:seed"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "drizzle-orm": "^0.44.5",
+    "next": "^15.5.4",
+    "pdfjs-dist": "^4.10.38",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.1",
+    "@tailwindcss/postcss": "^4.1.13",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^22.18.6",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.13",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  },
+  "type": "module"
+}

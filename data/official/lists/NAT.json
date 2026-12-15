@@ -1,0 +1,1727 @@
+{
+ "examType": "NAT",
+ "title": "Questions de connaissance pour l'examen civique - Nationalité française (DGEF, PDF du 12/12/2025)",
+ "pageUrl": "https://www.immigration.interieur.gouv.fr/documentation/guides-textes-et-brochures/questions-de-connaissance-pour-lexamen-civique-nationalite-francaise.html",
+ "documentUrl": "https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-01/examen-civique-naturalisation-questions-de-connaissance-20251212.pdf",
+ "verifiedAt": "2026-11-07T00:00:00.000Z",
+ "sha256": "482f5d9f91f0fd33e0726800022c66bd6bac6f8edadd0a2492820a7b5eb2bed6",
+ "snapshot": "NAT-2026-11-07.pdf",
+ "count": 244,
+ "uniqueCount": 243,
+ "duplicates": [
+  "Qui peut se présenter aux élections présidentielles ?"
+ ],
+ "warnings": [
+  "Cellule ne contenant que « ? » ignorée (après : « Quelle mer ou océan borde la France métropolitaine ? »)"
+ ],
+ "entries": [
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 1,
+   "text": "Complétez les paroles de la Marseillaise \"Allons enfants de la patrie...\"",
+   "key": "completezlesparolesdelamarseillaiseallonsenfantsdelapatrie"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 2,
+   "text": "Dans le cadre d'un entretien d'embauche, que peut-on demander au candidat ?",
+   "key": "danslecadredunentretiendembauchequepeutondemanderaucandidat"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 3,
+   "text": "Déclarer ses revenus aux services fiscaux est :",
+   "key": "declarersesrevenusauxservicesfiscauxest"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 4,
+   "text": "En France, les impôts permettent de financer les dépenses publiques. Quelle proposition est correcte ?",
+   "key": "enfrancelesimpotspermettentdefinancerlesdepensespubliquesquellepropositionestcorrecte"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 5,
+   "text": "La liberté d'association est :",
+   "key": "lalibertedassociationest"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 6,
+   "text": "La liberté d'expression sur les réseaux sociaux en France est :",
+   "key": "lalibertedexpressionsurlesreseauxsociauxenfranceest"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 7,
+   "text": "Lequel de ces prénoms évoque un symbole de la République ?",
+   "key": "lequeldecesprenomsevoqueunsymboledelarepublique"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 8,
+   "text": "Lequel de ces symboles représente la République française ?",
+   "key": "lequeldecessymbolesrepresentelarepubliquefrancaise"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 9,
+   "text": "Où peut-on voir la devise de la République ?",
+   "key": "oupeutonvoirladevisedelarepublique"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 10,
+   "text": "Lesquels sont des symboles officiels de la République française ?",
+   "key": "lesquelssontdessymbolesofficielsdelarepubliquefrancaise"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 11,
+   "text": "Peut-on brûler publiquement un drapeau français ?",
+   "key": "peutonbrulerpubliquementundrapeaufrancais"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 12,
+   "text": "Quand la sécurité sociale a-t-elle été établie en France ?",
+   "key": "quandlasecuritesocialeatelleeteetablieenfrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 13,
+   "text": "Que commémore la fête nationale ?",
+   "key": "quecommemorelafetenationale"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 14,
+   "text": "Que porte Marianne sur la tête ?",
+   "key": "queportemariannesurlatete"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 15,
+   "text": "Quel symbole de la République peut-on voir sur les maillots de l'équipe de France de football ?",
+   "key": "quelsymboledelarepubliquepeutonvoirsurlesmaillotsdelequipedefrancedefootball"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 16,
+   "text": "Quelle est la devise de la République française ?",
+   "key": "quelleestladevisedelarepubliquefrancaise"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 17,
+   "text": "Qu'est-ce que la liberté d'association ?",
+   "key": "questcequelalibertedassociation"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 18,
+   "text": "Qu'est-ce qu'une liberté ?",
+   "key": "questcequuneliberte"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 19,
+   "text": "Sur quel document peut-on voir Marianne ?",
+   "key": "surqueldocumentpeutonvoirmarianne"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 20,
+   "text": "Une des valeurs de la devise républicaine est l'Égalité. Qu'est-ce que cela signifie ?",
+   "key": "unedesvaleursdeladeviserepublicaineestlegalitequestcequecelasignifie"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 21,
+   "text": "Une personne peut-elle changer librement de religion en France ?",
+   "key": "unepersonnepeutellechangerlibrementdereligionenfrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 22,
+   "text": "Que peut faire un usager du service public dans une mairie ?",
+   "key": "quepeutfaireunusagerduservicepublicdansunemairie"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 23,
+   "text": "En France, il est possible pour l'État de financer :",
+   "key": "enfranceilestpossiblepourletatdefinancer"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 24,
+   "text": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?",
+   "key": "enquelleanneelaloideseparationdeseglisesetdeletatatelleetevotee"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 25,
+   "text": "Que dit la loi de 1905 ?",
+   "key": "queditlaloide1905"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 26,
+   "text": "Que garantit le principe de laïcité ?",
+   "key": "quegarantitleprincipedelaicite"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 27,
+   "text": "Quel jour célèbre-t-on officiellement la laïcité en France ?",
+   "key": "queljourcelebretonofficiellementlalaiciteenfrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 28,
+   "text": "Quel symbole religieux peut être porté dans une école publique dans le respect de la laïcité ?",
+   "key": "quelsymbolereligieuxpeutetreportedansuneecolepubliquedanslerespectdelalaicite"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 29,
+   "text": "Quel terme désigne précisément la haine ou les préjugés contre les Juifs ?",
+   "key": "queltermedesigneprecisementlahaineoulesprejugescontrelesjuifs"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 30,
+   "text": "Quel texte est considéré comme le texte fondateur de la laïcité ?",
+   "key": "queltexteestconsiderecommeletextefondateurdelalaicite"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 31,
+   "text": "Quelle institution française doit rester neutre en matière de religion ?",
+   "key": "quelleinstitutionfrancaisedoitresterneutreenmatieredereligion"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 32,
+   "text": "Qu'est-ce que la laïcité ?",
+   "key": "questcequelalaicite"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 33,
+   "text": "À l'école, la charte de la laïcité permet de :",
+   "key": "alecolelachartedelalaicitepermetde"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 34,
+   "text": "Qui doit respecter et veiller à la neutralité religieuse dans les services publics ?",
+   "key": "quidoitrespecteretveilleralaneutralitereligieusedanslesservicespublics"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Principes et valeurs de la République",
+   "position": 35,
+   "text": "Une personne déclare ne croire en aucun dieu. On peut dire :",
+   "key": "unepersonnedeclarenecroireenaucundieuonpeutdire"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 36,
+   "text": "Comment est désigné le Premier ministre ?",
+   "key": "commentestdesignelepremierministre"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 37,
+   "text": "Qui peut se présenter aux élections présidentielles ?",
+   "key": "quipeutsepresenterauxelectionspresidentielles"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 38,
+   "text": "À qui appartient la souveraineté nationale ?",
+   "key": "aquiappartientlasouverainetenationale"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 39,
+   "text": "Qui est élu lors des élections municipales ?",
+   "key": "quiestelulorsdeselectionsmunicipales"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 40,
+   "text": "L'inscription sur les listes électorales est :",
+   "key": "linscriptionsurleslisteselectoralesest"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 41,
+   "text": "Quelle condition est nécessaire pour voter aux élections présidentielles ?",
+   "key": "quelleconditionestnecessairepourvoterauxelectionspresidentielles"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 42,
+   "text": "Quelle condition faut-il remplir pour être candidat aux élections municipales ?",
+   "key": "quelleconditionfautilremplirpouretrecandidatauxelectionsmunicipales"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 43,
+   "text": "Parmi ces autorités, laquelle est élue ?",
+   "key": "parmicesautoriteslaquelleestelue"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 44,
+   "text": "Quelles sont les fonctions du maire ?",
+   "key": "quellessontlesfonctionsdumaire"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 45,
+   "text": "Qui peut se présenter aux élections présidentielles ?",
+   "key": "quipeutsepresenterauxelectionspresidentielles"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 46,
+   "text": "Une personne, n'ayant pas d'accès à internet, veut s'inscrire sur les listes électorales pour pouvoir voter aux prochaines élections politiques. Où peut-elle s'inscrire ?",
+   "key": "unepersonnenayantpasdaccesainternetveutsinscriresurleslisteselectoralespourpouvoirvoterauxprochaineselectionspolitiquesoupeutellesinscrire"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 47,
+   "text": "À quel âge peut-on devenir électeur ?",
+   "key": "aquelagepeutondevenirelecteur"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 48,
+   "text": "En France, est-ce obligatoire de voter ?",
+   "key": "enfranceestceobligatoiredevoter"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 49,
+   "text": "A-t-on le droit de ne pas respecter une loi ?",
+   "key": "atonledroitdenepasrespecteruneloi"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 50,
+   "text": "Comment sont désignés les députés ?",
+   "key": "commentsontdesigneslesdeputes"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 51,
+   "text": "Qui vote les lois ?",
+   "key": "quivoteleslois"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 52,
+   "text": "La séparation des pouvoirs est un principe fondamental. Quels sont les trois pouvoirs concernés ?",
+   "key": "laseparationdespouvoirsestunprincipefondamentalquelssontlestroispouvoirsconcernes"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 53,
+   "text": "Qu'est-ce que l'État de droit ?",
+   "key": "questcequeletatdedroit"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 54,
+   "text": "Quelles sont les durées du mandat du conseil municipal et du maire ?",
+   "key": "quellessontlesdureesdumandatduconseilmunicipaletdumaire"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 55,
+   "text": "Qui est élu lors des élections législatives ?",
+   "key": "quiestelulorsdeselectionslegislatives"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 56,
+   "text": "Quelle est la durée du mandat du Président de la République française ?",
+   "key": "quelleestladureedumandatdupresidentdelarepubliquefrancaise"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 57,
+   "text": "Quelle est la durée du mandat des députés ?",
+   "key": "quelleestladureedumandatdesdeputes"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 58,
+   "text": "Quelle est la durée du mandat des sénateurs ?",
+   "key": "quelleestladureedumandatdessenateurs"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 59,
+   "text": "Qui dirige l'action du gouvernement ?",
+   "key": "quidirigelactiondugouvernement"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 60,
+   "text": "En France, est-ce possible d'adhérer à un parti politique ?",
+   "key": "enfranceestcepossibledadhereraunpartipolitique"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 61,
+   "text": "Qui sanctionne l'auteur d'un vol ?",
+   "key": "quisanctionnelauteurdunvol"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 62,
+   "text": "Qui gère les collèges publics ?",
+   "key": "quigerelescollegespublics"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 63,
+   "text": "Qui gère les écoles primaires et maternelles publiques ?",
+   "key": "quigerelesecolesprimairesetmaternellespubliques"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 64,
+   "text": "Comment sont désignés les maires ?",
+   "key": "commentsontdesigneslesmaires"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 65,
+   "text": "Quelle collectivité territoriale est responsable des transports régionaux ?",
+   "key": "quellecollectiviteterritorialeestresponsabledestransportsregionaux"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 66,
+   "text": "Quelle est l'une des voies possibles pour modifier la Constitution ?",
+   "key": "quelleestlunedesvoiespossiblespourmodifierlaconstitution"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 67,
+   "text": "Qui assure l'intérim du président de la République en cas de décès ?",
+   "key": "quiassurelinterimdupresidentdelarepubliqueencasdedeces"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 68,
+   "text": "Quel est le rôle du Conseil constitutionnel ?",
+   "key": "quelestleroleduconseilconstitutionnel"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 69,
+   "text": "Quelle condition est obligatoire pour se présenter à l'élection présidentielle ?",
+   "key": "quelleconditionestobligatoirepoursepresenteralelectionpresidentielle"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 70,
+   "text": "Combien y a-t-il de départements en France ?",
+   "key": "combienyatildedepartementsenfrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 71,
+   "text": "Comment est organisé le découpage administratif de la France ?",
+   "key": "commentestorganiseledecoupageadministratifdelafrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 72,
+   "text": "Qui représente l'État dans un département ?",
+   "key": "quirepresenteletatdansundepartement"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 73,
+   "text": "Quel est le rôle du Président de la République ?",
+   "key": "quelestleroledupresidentdelarepublique"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 74,
+   "text": "Quel est le rôle du Premier ministre ?",
+   "key": "quelestleroledupremierministre"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 75,
+   "text": "Quel est le rôle du Défenseur des droits ?",
+   "key": "quelestleroledudefenseurdesdroits"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 76,
+   "text": "En quelle année la citoyenneté européenne a-t-elle été créée ?",
+   "key": "enquelleanneelacitoyenneteeuropeenneatelleetecreee"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 77,
+   "text": "Qui a composé l'hymne de l'Union européenne ?",
+   "key": "quiacomposelhymnedelunioneuropeenne"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 78,
+   "text": "Quand est célébrée la journée de l'Europe ?",
+   "key": "quandestcelebreelajourneedeleurope"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 79,
+   "text": "Où est le siège de la Banque centrale européenne?",
+   "key": "ouestlesiegedelabanquecentraleeuropeenne"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 80,
+   "text": "Où est le siège de la Commission européenne ?",
+   "key": "ouestlesiegedelacommissioneuropeenne"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 81,
+   "text": "Qui siège au Parlement européen ?",
+   "key": "quisiegeauparlementeuropeen"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 82,
+   "text": "Combien d'États font partie de l'Union européenne au 1er janvier 2025 ?",
+   "key": "combiendetatsfontpartiedelunioneuropeenneau1erjanvier2025"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 83,
+   "text": "En quelle année le traité de Maastricht, qui marque la fondation de l'Union européenne, a-t-il été signé ?",
+   "key": "enquelleanneeletraitedemaastrichtquimarquelafondationdelunioneuropeenneatiletesigne"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 84,
+   "text": "Quel traité concerne la construction de l'Union européenne ?",
+   "key": "queltraiteconcernelaconstructiondelunioneuropeenne"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 85,
+   "text": "Quel État a quitté l'Union Européenne en 2020 ?",
+   "key": "queletataquittelunioneuropeenneen2020"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 86,
+   "text": "Quel est l'hymne de l'Union Européenne ?",
+   "key": "quelestlhymnedelunioneuropeenne"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 87,
+   "text": "De quoi est composé le drapeau européen ?",
+   "key": "dequoiestcomposeledrapeaueuropeen"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 88,
+   "text": "Qui élit les députés européens ?",
+   "key": "quielitlesdeputeseuropeens"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Système institutionnel et politique",
+   "position": 89,
+   "text": "Où est le siège du Parlement européen ?",
+   "key": "ouestlesiegeduparlementeuropeen"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 90,
+   "text": "À quoi sert le droit de grève ?",
+   "key": "aquoisertledroitdegreve"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 91,
+   "text": "Au nom de quoi l'État justifie-t-il la restriction des droits ?",
+   "key": "aunomdequoiletatjustifietillarestrictiondesdroits"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 92,
+   "text": "Laquelle de ces citations est inscrite dans la Déclaration des Droits de l'Homme et du Citoyen de 1789 ?",
+   "key": "laquelledecescitationsestinscritedansladeclarationdesdroitsdelhommeetducitoyende1789"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 93,
+   "text": "L'article 4 de la Déclaration des droits de l'homme et du citoyen affirme que \"la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui\". Qu'est-ce que cela signifie ?",
+   "key": "larticle4deladeclarationdesdroitsdelhommeetducitoyenaffirmequelaliberteconsisteapouvoirfairetoutcequinenuitpasaautruiquestcequecelasignifie"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 94,
+   "text": "Que dit l'article 1er de la Constitution française ?",
+   "key": "queditlarticle1erdelaconstitutionfrancaise"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 95,
+   "text": "Que garantit la liberté de la presse ?",
+   "key": "quegarantitlalibertedelapresse"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 96,
+   "text": "Que permet la liberté de circulation ?",
+   "key": "quepermetlalibertedecirculation"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 97,
+   "text": "Que signifie être citoyen d'un État ?",
+   "key": "quesignifieetrecitoyendunetat"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 98,
+   "text": "Que sont les droits fondamentaux ?",
+   "key": "quesontlesdroitsfondamentaux"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 99,
+   "text": "Quel droit protège une personne contre une arrestation arbitraire ?",
+   "key": "queldroitprotegeunepersonnecontreunearrestationarbitraire"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 100,
+   "text": "Quel est le texte fondateur établissant les droits et les devoirs de chaque citoyen ?",
+   "key": "quelestletextefondateuretablissantlesdroitsetlesdevoirsdechaquecitoyen"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 101,
+   "text": "Quel texte affirme que tous les hommes naissent libres et égaux en droits ?",
+   "key": "queltexteaffirmequetousleshommesnaissentlibresetegauxendroits"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 102,
+   "text": "Quelle situation est une atteinte à la dignité humaine ?",
+   "key": "quellesituationestuneatteintealadignitehumaine"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 103,
+   "text": "Qu'est-ce que la liberté d'expression ?",
+   "key": "questcequelalibertedexpression"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 104,
+   "text": "Suite à une interpellation par la police, il est possible de :",
+   "key": "suiteauneinterpellationparlapoliceilestpossiblede"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 105,
+   "text": "Tous les citoyens français ont-ils une religion ?",
+   "key": "touslescitoyensfrancaisontilsunereligion"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 106,
+   "text": "À quel âge est la majorité numérique en France ?",
+   "key": "aquelageestlamajoritenumeriqueenfrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 107,
+   "text": "Dans lequel de ces endroits est-on autorisé à fumer ?",
+   "key": "danslequeldecesendroitsestonautoriseafumer"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 108,
+   "text": "En France, la conduite sans permis d'une moto est :",
+   "key": "enfrancelaconduitesanspermisdunemotoest"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 109,
+   "text": "En quoi consiste le devoir de solidarité ?",
+   "key": "enquoiconsisteledevoirdesolidarite"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 110,
+   "text": "Est-ce légal d'être marié à plusieurs personnes en même temps ?",
+   "key": "estcelegaldetremarieaplusieurspersonnesenmemetemps"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 111,
+   "text": "Est-ce obligatoire de déclarer ses impôts chaque année en France ?",
+   "key": "estceobligatoirededeclarersesimpotschaqueanneeenfrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 112,
+   "text": "Est-il obligatoire de porter secours à une personne en danger ?",
+   "key": "estilobligatoiredeportersecoursaunepersonneendanger"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 113,
+   "text": "Être juré d'assises est :",
+   "key": "etrejuredassisesest"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 114,
+   "text": "La vente d'alcool en France est interdite aux personnes de moins de :",
+   "key": "laventedalcoolenfranceestinterditeauxpersonnesdemoinsde"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 115,
+   "text": "Le non-respect du code de la route est :",
+   "key": "lenonrespectducodedelarouteest"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 116,
+   "text": "Lequel de ces crimes ou délits peut entrainer la privation des droits civils et politiques par un juge ?",
+   "key": "lequeldecescrimesoudelitspeutentrainerlaprivationdesdroitscivilsetpolitiquesparunjuge"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 117,
+   "text": "Pour obtenir une carte d'identité, il faut :",
+   "key": "pourobtenirunecartedidentiteilfaut"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 118,
+   "text": "Pour quel motif peut-on limiter la liberté d'expression ?",
+   "key": "pourquelmotifpeutonlimiterlalibertedexpression"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 119,
+   "text": "Que doit faire un citoyen s'il est appelé à être juré dans un procès d'assises ?",
+   "key": "quedoitfaireuncitoyensilestappeleaetrejuredansunprocesdassises"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 120,
+   "text": "Quel est l'âge de la majorité civile en France ?",
+   "key": "quelestlagedelamajoritecivileenfrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 121,
+   "text": "Quel est l'un des devoirs principaux d'un citoyen français ?",
+   "key": "quelestlundesdevoirsprincipauxduncitoyenfrancais"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 122,
+   "text": "Quelle est l'infraction la plus grave ?",
+   "key": "quelleestlinfractionlaplusgrave"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 123,
+   "text": "Qu'est-ce que la citoyenneté numérique ?",
+   "key": "questcequelacitoyennetenumerique"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 124,
+   "text": "Qu'est-ce que le devoir de mémoire ?",
+   "key": "questcequeledevoirdememoire"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Droits et devoirs",
+   "position": 125,
+   "text": "Une personne est privée de ses droits civils et politiques pendant 5 ans suite à une condamnation. Parmi ces propositions laquelle est correcte ? Pendant 5 ans,...",
+   "key": "unepersonneestpriveedesesdroitscivilsetpolitiquespendant5anssuiteaunecondamnationparmicespropositionslaquelleestcorrectependant5ans"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 126,
+   "text": "Parmi ces textes, lequel a été adopté sous Napoléon Ier ?",
+   "key": "parmicestexteslequelaeteadoptesousnapoleonier"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 127,
+   "text": "Qui a été président de la Ve République ?",
+   "key": "quiaetepresidentdelaverepublique"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 128,
+   "text": "Que signifie la date du 14 juillet pour les Français ?",
+   "key": "quesignifieladatedu14juilletpourlesfrancais"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 129,
+   "text": "Lequel de ces pays est un pays fondateur de l'Union Européenne ?",
+   "key": "lequeldecespaysestunpaysfondateurdelunioneuropeenne"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 130,
+   "text": "Dans quelle région est située une partie des plages du débarquement ayant permis d'engager la libération de la France ?",
+   "key": "dansquelleregionestsitueeunepartiedesplagesdudebarquementayantpermisdengagerlaliberationdelafrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 131,
+   "text": "Dans quelle ville les rois de France étaient-ils couronnés ?",
+   "key": "dansquellevillelesroisdefranceetaientilscouronnes"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 132,
+   "text": "Quel roi de France a été guillotiné pendant la Révolution française ?",
+   "key": "quelroidefranceaeteguillotinependantlarevolutionfrancaise"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 133,
+   "text": "En quelle année a débuté la Révolution française ?",
+   "key": "enquelleanneeadebutelarevolutionfrancaise"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 134,
+   "text": "En quelle année Napoléon Ier est-il devenu empereur ?",
+   "key": "enquelleanneenapoleonierestildevenuempereur"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 135,
+   "text": "Lequel de ces personnages a un lien avec la République française ?",
+   "key": "lequeldecespersonnagesaunlienaveclarepubliquefrancaise"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 136,
+   "text": "De quand date l'appel à la résistance du général de Gaulle ?",
+   "key": "dequanddatelappelalaresistancedugeneraldegaulle"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 137,
+   "text": "Qu'est-ce que la Shoah ?",
+   "key": "questcequelashoah"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 138,
+   "text": "Quel pays a été une colonie française ?",
+   "key": "quelpaysaeteunecoloniefrancaise"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 139,
+   "text": "Depuis quand les Français élisent-ils le président de la République au suffrage universel direct ?",
+   "key": "depuisquandlesfrancaiselisentilslepresidentdelarepubliqueausuffrageuniverseldirect"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 140,
+   "text": "En quelle année l'Union européenne a-t-elle été fondée?",
+   "key": "enquelleanneelunioneuropeenneatelleetefondee"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 141,
+   "text": "Quand a eu lieu la Seconde guerre mondiale ?",
+   "key": "quandaeulieulasecondeguerremondiale"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 142,
+   "text": "Quand a eu lieu la Première guerre mondiale ?",
+   "key": "quandaeulieulapremiereguerremondiale"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 143,
+   "text": "Sous quel président a été abolie la peine de mort en France?",
+   "key": "sousquelpresidentaeteabolielapeinedemortenfrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 144,
+   "text": "Que célèbre-t-on le 8 mai ?",
+   "key": "quecelebretonle8mai"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 145,
+   "text": "Quelle est la première étape de la construction européenne en 1951 ?",
+   "key": "quelleestlapremiereetapedelaconstructioneuropeenneen1951"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 146,
+   "text": "Qui était une figure de la Résistance française pendant la Seconde Guerre mondiale ?",
+   "key": "quietaitunefiguredelaresistancefrancaisependantlasecondeguerremondiale"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 147,
+   "text": "Le 11 novembre est un jour férié. À quoi correspond cette date ?",
+   "key": "le11novembreestunjourferieaquoicorrespondcettedate"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 148,
+   "text": "Depuis quand l'esclavage a-t-il été aboli en France ?",
+   "key": "depuisquandlesclavageatileteabolienfrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 149,
+   "text": "Qui a aboli l'esclavage en France ?",
+   "key": "quiaabolilesclavageenfrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 150,
+   "text": "Depuis quelle année l'école publique est-elle gratuite ?",
+   "key": "depuisquelleanneelecolepubliqueestellegratuite"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 151,
+   "text": "En 1944, qu'est-ce qui a changé pour les femmes ?",
+   "key": "en1944questcequiachangepourlesfemmes"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 152,
+   "text": "Quelle organisation a été créée en 1945 après la Seconde Guerre mondiale ?",
+   "key": "quelleorganisationaetecreeeen1945apreslasecondeguerremondiale"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 153,
+   "text": "En quelle année l'euro est-il devenu la monnaie officielle de la France ?",
+   "key": "enquelleanneeleuroestildevenulamonnaieofficielledelafrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 154,
+   "text": "Lors de la seconde guerre mondiale, à quelle date la ville de Paris a-t-elle été libérée ?",
+   "key": "lorsdelasecondeguerremondialeaquelledatelavilledeparisatelleeteliberee"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 155,
+   "text": "Quel était le principal port français impliqué dans la traite négrière au XVIIIe siècle ?",
+   "key": "queletaitleprincipalportfrancaisimpliquedanslatraitenegriereauxviiiesiecle"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 156,
+   "text": "Quel célèbre philosophe des Lumières a dénoncé l'esclavage ?",
+   "key": "quelcelebrephilosophedeslumieresadenoncelesclavage"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 157,
+   "text": "Quel peintre est français ?",
+   "key": "quelpeintreestfrancais"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 158,
+   "text": "Quel plat est une spécialité de la cuisine française ?",
+   "key": "quelplatestunespecialitedelacuisinefrancaise"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 159,
+   "text": "Qui était Marie Curie ?",
+   "key": "quietaitmariecurie"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 160,
+   "text": "Qui a peint \"La liberté guidant le peuple\" ?",
+   "key": "quiapeintlaliberteguidantlepeuple"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 161,
+   "text": "Dans quel grand musée parisien est exposée la Joconde ?",
+   "key": "dansquelgrandmuseeparisienestexposeelajoconde"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 162,
+   "text": "Quel château célèbre se trouve près de Paris et symbolise le pouvoir royal de Louis XIV ?",
+   "key": "quelchateaucelebresetrouvepresdeparisetsymboliselepouvoirroyaldelouisxiv"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 163,
+   "text": "Où peut-on voir des peintures préhistoriques en France ?",
+   "key": "oupeutonvoirdespeinturesprehistoriquesenfrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 164,
+   "text": "Quel peintre célèbre a peint les Nymphéas ?",
+   "key": "quelpeintrecelebreapeintlesnympheas"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 165,
+   "text": "Pendant quelles journées peut-on visiter gratuitement des lieux culturels en France ?",
+   "key": "pendantquellesjourneespeutonvisitergratuitementdeslieuxculturelsenfrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 166,
+   "text": "Que symbolise le 1er mai ?",
+   "key": "quesymbolisele1ermai"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 167,
+   "text": "Qui était Monsieur Rouget de Lisle ?",
+   "key": "quietaitmonsieurrougetdelisle"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 168,
+   "text": "À quelle occasion a été construite la Tour Eiffel ?",
+   "key": "aquelleoccasionaeteconstruitelatoureiffel"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 169,
+   "text": "Quelle chaîne de montagnes est située entre la France et l'Italie ?",
+   "key": "quellechainedemontagnesestsitueeentrelafranceetlitalie"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 170,
+   "text": "Qui était Molière ?",
+   "key": "quietaitmoliere"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 171,
+   "text": "Qui était Charles Baudelaire ?",
+   "key": "quietaitcharlesbaudelaire"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 172,
+   "text": "Qui était George Sand ?",
+   "key": "quietaitgeorgesand"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 173,
+   "text": "Qui était Simone de Beauvoir ?",
+   "key": "quietaitsimonedebeauvoir"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 174,
+   "text": "Qui était Albert Camus ?",
+   "key": "quietaitalbertcamus"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 175,
+   "text": "Qui était Marguerite Yourcenar ?",
+   "key": "quietaitmargueriteyourcenar"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 176,
+   "text": "Qui était Paul Cézanne ?",
+   "key": "quietaitpaulcezanne"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 177,
+   "text": "Qui était Auguste Rodin ?",
+   "key": "quietaitaugusterodin"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 178,
+   "text": "Qui était un célèbre compositeur français ?",
+   "key": "quietaituncelebrecompositeurfrancais"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 179,
+   "text": "Qui était Auguste Renoir ?",
+   "key": "quietaitaugusterenoir"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 180,
+   "text": "Quel musée est situé à Paris ?",
+   "key": "quelmuseeestsitueaparis"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 181,
+   "text": "Quel monument historique se trouve sur une île en Normandie ?",
+   "key": "quelmonumenthistoriquesetrouvesuruneileennormandie"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 182,
+   "text": "Quelle ville française fait partie des 10 plus grandes métropoles du pays ?",
+   "key": "quellevillefrancaisefaitpartiedes10plusgrandesmetropolesdupays"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 183,
+   "text": "Quelle île fait partie des Antilles françaises ?",
+   "key": "quelleilefaitpartiedesantillesfrancaises"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 184,
+   "text": "Quelle île est française ?",
+   "key": "quelleileestfrancaise"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 185,
+   "text": "Quelle est la plus haute montagne de France?",
+   "key": "quelleestlaplushautemontagnedefrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 186,
+   "text": "Quelle île française est située dans l'océan indien ?",
+   "key": "quelleilefrancaiseestsitueedansloceanindien"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 187,
+   "text": "Quel département français a une frontière avec le Brésil ?",
+   "key": "queldepartementfrancaisaunefrontiereaveclebresil"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 188,
+   "text": "De quelle ville française décolle la fusée Ariane ?",
+   "key": "dequellevillefrancaisedecollelafuseeariane"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 189,
+   "text": "Quelle mer ou océan borde la France métropolitaine ?",
+   "key": "quellemerouoceanbordelafrancemetropolitaine"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 190,
+   "text": "Quelle île est un département d'outre-mer français ?",
+   "key": "quelleileestundepartementdoutremerfrancais"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 191,
+   "text": "Qu'est-ce que la France d'outre-mer ?",
+   "key": "questcequelafrancedoutremer"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 192,
+   "text": "Quelle est la population approximative de la France en 2025 ?",
+   "key": "quelleestlapopulationapproximativedelafranceen2025"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 193,
+   "text": "Quel est le principal port maritime de France ?",
+   "key": "quelestleprincipalportmaritimedefrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 194,
+   "text": "Combien y a-t-il de régions en France métropolitaine ?",
+   "key": "combienyatilderegionsenfrancemetropolitaine"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 195,
+   "text": "Quelle île française se trouve au sud-est du continent africain ?",
+   "key": "quelleilefrancaisesetrouveausudestducontinentafricain"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 196,
+   "text": "Quel est le chef-lieu de la région Auvergne-Rhône-Alpes ?",
+   "key": "quelestlecheflieudelaregionauvergnerhonealpes"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 197,
+   "text": "Quel est le chef-lieu de la région Bretagne ?",
+   "key": "quelestlecheflieudelaregionbretagne"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 198,
+   "text": "Quel est le chef-lieu de la région Provence-Alpes-Côte d'Azur ?",
+   "key": "quelestlecheflieudelaregionprovencealpescotedazur"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 199,
+   "text": "Quel est le 101ème département français depuis 2011 ?",
+   "key": "quelestle101emedepartementfrancaisdepuis2011"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 200,
+   "text": "Quelle région française est réputée pour ses stations de ski ?",
+   "key": "quelleregionfrancaiseestreputeepoursesstationsdeski"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Histoire, géographie et culture",
+   "position": 201,
+   "text": "Quel fleuve traverse Paris ?",
+   "key": "quelfleuvetraverseparis"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 202,
+   "text": "Où faut-il déclarer la naissance d'un enfant ?",
+   "key": "oufautildeclarerlanaissancedunenfant"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 203,
+   "text": "Quelle action peut réaliser le locataire d'un logement sans l'autorisation du propriétaire ?",
+   "key": "quelleactionpeutrealiserlelocatairedunlogementsanslautorisationduproprietaire"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 204,
+   "text": "Quel mariage est reconnu légalement ?",
+   "key": "quelmariageestreconnulegalement"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 205,
+   "text": "Le stationnement sur une place réservée aux personnes handicapées :",
+   "key": "lestationnementsuruneplacereserveeauxpersonneshandicapees"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 206,
+   "text": "Si une machine à laver est cassée, il est possible de :",
+   "key": "siunemachinealaverestcasseeilestpossiblede"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 207,
+   "text": "Dans quel cas faut-il déclarer son enfant au service d'état civil ?",
+   "key": "dansquelcasfautildeclarersonenfantauservicedetatcivil"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 208,
+   "text": "Quand faut-il déclarer son enfant au service d'état civil ?",
+   "key": "quandfautildeclarersonenfantauservicedetatcivil"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 209,
+   "text": "Quel numéro d'urgence permet d'appeler la police ?",
+   "key": "quelnumerodurgencepermetdappelerlapolice"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 210,
+   "text": "Quel numéro d'urgence permet d'appeler le SAMU ?",
+   "key": "quelnumerodurgencepermetdappelerlesamu"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 211,
+   "text": "Auprès de quelle institution les parents peuvent inscrire leurs enfants à l'école publique ?",
+   "key": "aupresdequelleinstitutionlesparentspeuventinscrireleursenfantsalecolepublique"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 212,
+   "text": "En cas de divorce, qui exerce l'autorité parentale ?",
+   "key": "encasdedivorcequiexercelautoriteparentale"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 213,
+   "text": "Quelle aide permet aux personnes qui ont des difficultés financières d'avoir un avocat ?",
+   "key": "quelleaidepermetauxpersonnesquiontdesdifficultesfinancieresdavoirunavocat"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 214,
+   "text": "Qui peut demander le divorce de personnes mariées ?",
+   "key": "quipeutdemanderledivorcedepersonnesmariees"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 215,
+   "text": "Auprès de quel organisme faut-il demander le remboursement des frais de santé ?",
+   "key": "aupresdequelorganismefautildemanderleremboursementdesfraisdesante"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 216,
+   "text": "La contraception :",
+   "key": "lacontraception"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 217,
+   "text": "À quoi sert la carte Vitale ?",
+   "key": "aquoisertlacartevitale"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 218,
+   "text": "À quoi sert une mutuelle santé ?",
+   "key": "aquoisertunemutuellesante"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 219,
+   "text": "Qu'est-ce que le tiers payant ?",
+   "key": "questcequeletierspayant"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 220,
+   "text": "L'inscription à l'Assurance maladie est :",
+   "key": "linscriptionalassurancemaladieest"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 221,
+   "text": "L'avortement est-il possible en France ?",
+   "key": "lavortementestilpossibleenfrance"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 222,
+   "text": "Travailler sans être déclaré est :",
+   "key": "travaillersansetredeclareest"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 223,
+   "text": "Qu'est-ce que le SMIC ?",
+   "key": "questcequelesmic"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 224,
+   "text": "Quelle est la première démarche à réaliser pour chercher un emploi ?",
+   "key": "quelleestlapremieredemarchearealiserpourchercherunemploi"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 225,
+   "text": "Quelle est la durée légale du temps de travail par semaine ?",
+   "key": "quelleestladureelegaledutempsdetravailparsemaine"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 226,
+   "text": "Qui peut demander un congé parental d'éducation ?",
+   "key": "quipeutdemanderuncongeparentaldeducation"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 227,
+   "text": "Une personne étrangère, en situation régulière, peut créer son entreprise :",
+   "key": "unepersonneetrangereensituationregulierepeutcreersonentreprise"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 228,
+   "text": "Une femme peut-elle créer son entreprise ?",
+   "key": "unefemmepeutellecreersonentreprise"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 229,
+   "text": "Quels sont les textes qui définissent les règles au travail ?",
+   "key": "quelssontlestextesquidefinissentlesreglesautravail"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 230,
+   "text": "Quelles sont les affaires traitées par le conseil de prud'hommes ?",
+   "key": "quellessontlesaffairestraiteesparleconseildeprudhommes"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 231,
+   "text": "Qui a le droit de se syndiquer ?",
+   "key": "quialedroitdesesyndiquer"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 232,
+   "text": "Est-il possible de licencier une femme enceinte ou en congé maternité, en raison de sa grossesse ?",
+   "key": "estilpossibledelicencierunefemmeenceinteouencongematerniteenraisondesagrossesse"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 233,
+   "text": "L'instruction des enfants est obligatoire de :",
+   "key": "linstructiondesenfantsestobligatoirede"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 234,
+   "text": "Des parents ne respectent pas l'obligation d'instruction pour leurs enfants. Quelle sanction maximale risquent-ils ?",
+   "key": "desparentsnerespectentpaslobligationdinstructionpourleursenfantsquellesanctionmaximalerisquentils"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 235,
+   "text": "Quelle est la définition de l'autorité parentale ?",
+   "key": "quelleestladefinitiondelautoriteparentale"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 236,
+   "text": "Quel motif d'absence est accepté par l'école ?",
+   "key": "quelmotifdabsenceestaccepteparlecole"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 237,
+   "text": "Jusqu'à quel âge l'école est-elle obligatoire ?",
+   "key": "jusquaquelagelecoleestelleobligatoire"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 238,
+   "text": "À quel âge commence l'instruction obligatoire des enfants ?",
+   "key": "aquelagecommencelinstructionobligatoiredesenfants"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 239,
+   "text": "Comment s'appellent les établissements scolaires que les élèves intègrent après l'école élémentaire ?",
+   "key": "commentsappellentlesetablissementsscolairesqueleselevesintegrentapreslecoleelementaire"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 240,
+   "text": "En tant que parent d'élève, il est possible de :",
+   "key": "entantqueparentdeleveilestpossiblede"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 241,
+   "text": "Quelle instruction est prévue pour les enfants qui ne parlent pas français ?",
+   "key": "quelleinstructionestprevuepourlesenfantsquineparlentpasfrancais"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 242,
+   "text": "S'agissant de l'accueil des enfants en situation de handicap à l'école, laquelle des propositions est vraie ?",
+   "key": "sagissantdelaccueildesenfantsensituationdehandicapalecolelaquelledespropositionsestvraie"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 243,
+   "text": "Depuis le 1er juillet 2021, quelle est la durée du congé paternité ?",
+   "key": "depuisle1erjuillet2021quelleestladureeducongepaternite"
+  },
+  {
+   "examType": "NAT",
+   "theme": "Vivre dans la société française",
+   "position": 244,
+   "text": "Est-ce possible de punir physiquement ses enfants ?",
+   "key": "estcepossibledepunirphysiquementsesenfants"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "t_franceaccueil_2026_01_20",
+    "url": "https://forum.franceaccueil.com/t/retour-dexperience-examen-civique-2026/114",
+    "title": "Retour d'expérience examen Civique 2026 — Naturalisation (forum France Accueil)",
+    "publishedAt": "2026-01-20",
+    "verifiedAt": "2026-11-07",
+    "examTypes": ["NAT"],
+    "kind": "community",
+    "reliability": "low",
+    "summary": "Message publié par le compte du forum : examen passé à Paris, 28 questions de connaissance et 12 mises en situation, score annoncé de 38/40 après environ 3 semaines de préparation.",
+    "topics": ["Principes et valeurs de la République", "Histoire et géographie", "Institutions", "Union européenne", "Mises en situation : droits, devoirs, vote, valeurs républicaines"],
+    "difficulties": [],
+    "caveats": "Message unique, sans réponse visible, associé à un lien promotionnel vers un livre de préparation payant édité par le même site. Aucune question précise rapportée."
+  },
+  {
+    "id": "t_frenchcitizen_2026_01_07",
+    "url": "https://www.frenchcitizen.fr/blog/reussir-lexamen-civique-naturalisation-2026-temoignage-et-guide-pratique/",
+    "title": "Réussir l'Examen Civique Naturalisation 2026 : Témoignage et Guide Pratique (FrenchCitizen)",
+    "publishedAt": "2026-01-07",
+    "verifiedAt": "2026-11-07",
+    "examTypes": ["NAT"],
+    "kind": "community",
+    "reliability": "low",
+    "summary": "Article d'un site de préparation relatant le témoignage d'un candidat anonyme (Paris). Exemple de mise en situation rapporté : un voisin transforme son appartement en lieu de réception bruyant ; la bonne attitude est de passer par le dialogue, la médiation ou les autorités, pas de bloquer l'immeuble.",
+    "topics": ["Durée des mandats (Président, députés, sénateurs)", "Libération de Paris (août 1944)", "Loi de 1905", "Les Pyrénées", "Chef-lieu de la Bretagne (Rennes)", "Peintres célèbres", "Mise en situation : trouble de voisinage"],
+    "difficulties": ["Examen jugé accessible mais demandant des dates et chiffres précis"],
+    "caveats": "Témoignage anonyme relayé par un site commercial ; non vérifiable. Le quiz de l'article est éditorial et ne reproduit pas l'examen."
+  },
+  {
+    "id": "t_aggregate_theme_difficulty",
+    "url": "https://examen-civique-france.fr/blog/examen-civique-taux-reussite-2026/",
+    "title": "Statistiques d'entraînement publiées par une plateforme privée (taux de réussite par thème)",
+    "publishedAt": null,
+    "verifiedAt": "2026-11-07",
+    "examTypes": ["CR", "CSP", "NAT"],
+    "kind": "community",
+    "reliability": "low",
+    "summary": "Une plateforme affirme, à partir de ses propres sessions d'entraînement, que le thème « Principes et valeurs de la République » est le moins bien réussi. Une autre plateforme affirme l'inverse.",
+    "topics": ["Principes et valeurs de la République"],
+    "difficulties": ["Contradiction entre plateformes"],
+    "caveats": "Données internes de sites commerciaux, non vérifiables ; elles ne reflètent pas les résultats officiels, qui n'étaient pas publiés à la date de vérification."
+  }
+]

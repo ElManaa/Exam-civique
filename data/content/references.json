@@ -1,0 +1,16 @@
+{
+  "_comment": "Références externes utilisées par le champ « r » des contenus. Les autres valeurs de « r » sont des identifiants (slug) de fiches officielles de formation-civique.interieur.gouv.fr, résolus via data/sources/fiches-officielles.json. Les liens sont vérifiés par « npm run sync:official -- --check-links ».",
+  "arrete-2025": { "title": "Arrêté du 10 octobre 2025 relatif au programme, aux épreuves et aux modalités d'organisation de l'examen civique (Légifrance)", "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000052381620" },
+  "constitution": { "title": "Constitution du 4 octobre 1958 (Légifrance)", "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356" },
+  "code-electoral": { "title": "Code électoral (Légifrance)", "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070239" },
+  "code-penal": { "title": "Code pénal (Légifrance)", "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070719" },
+  "code-sante-publique": { "title": "Code de la santé publique (Légifrance)", "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665" },
+  "code-route": { "title": "Code de la route (Légifrance)", "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006074228" },
+  "code-travail": { "title": "Code du travail (Légifrance)", "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072050" },
+  "service-public": { "title": "Service-Public.fr — le site officiel de l'administration française", "url": "https://www.service-public.gouv.fr/" },
+  "france-travail": { "title": "France Travail — site officiel", "url": "https://www.francetravail.fr/" },
+  "europa-institutions": { "title": "Union européenne — institutions et organes (europa.eu)", "url": "https://european-union.europa.eu/index_fr" },
+  "vie-publique-majorite-numerique": { "title": "Vie-publique.fr — lois et politiques publiques (majorité numérique : loi du 7 juillet 2023)", "url": "https://www.vie-publique.fr/" },
+  "education-calendrier": { "title": "Calendrier scolaire — ministère de l'Éducation nationale", "url": "https://www.education.gouv.fr/calendrier-scolaire-100148" },
+  "formation-civique-examen": { "title": "Informations générales sur l'examen civique (formation-civique.interieur.gouv.fr)", "url": "https://formation-civique.interieur.gouv.fr/examen-civique/informations-g%C3%A9n%C3%A9rales-sur-lexamen-civique/" }
+}

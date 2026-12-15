@@ -1,0 +1,41 @@
+name: Synchronisation hebdomadaire des sources officielles
+
+on:
+  schedule:
+    - cron: "0 6 * * 1" # chaque lundi à 06:00 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      # Code de sortie 1 = synchronisation partielle (une source inaccessible) : on continue,
+      # le rapport indique honnêtement l'échec ; 2 = échec total.
+      - name: Synchroniser
+        id: sync
+        run: npm run sync:official -- --check-links || echo "status=$?" >> "$GITHUB_OUTPUT"
+      - run: npm run validate
+      - run: npm run coverage:report
+      - run: npm test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rapport-synchronisation
+          path: data/official/history/
+      # Toute modification (nouvelle liste, rapport) est proposée en pull request pour relecture :
+      # une nouvelle question n'est jamais publiée en QCM sans réponse validée.
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: sync/sources-officielles
+          title: "Synchronisation des sources officielles"
+          commit-message: "chore(data): synchronisation des sources officielles"
+          body: "Rapport généré par `npm run sync:official`. Vérifier les ajouts, retraits et modifications avant fusion ; rédiger et valider les QCM des nouvelles questions."
