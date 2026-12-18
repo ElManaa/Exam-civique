@@ -98,3 +98,22 @@ Une source inaccessible est **toujours** signalée comme un échec : elle n'est 
 - [`DATA_COVERAGE.md`](DATA_COVERAGE.md) — inventaire et couverture (généré)
 - [`SOURCES.md`](SOURCES.md) — références et dates de vérification
 - [`ARCHITECTURE.md`](ARCHITECTURE.md) — architecture, schéma, algorithmes, limites
+
+## Mise en ligne (Railway)
+
+Le site public stocke **toute la progression dans le navigateur du visiteur** (localStorage) : aucun compte, aucune donnée utilisateur côté serveur. Le contenu (questions, corrections) est généré en pages et JSON statiques au build.
+
+- Configuration : `railway.json` (build `npm run build` = import de la base + `next build`, démarrage `npm start`, healthcheck `/api/health`).
+- Déploiement : `railway up --service web` (ou connexion du dépôt GitHub dans Railway).
+
+| Variable | Rôle |
+|---|---|
+| `NEXT_PUBLIC_SITE_URL` | URL publique (canonicals, sitemap) — à changer après l'achat du domaine, puis redéployer |
+| `NEXT_PUBLIC_SITE_NAME` | Nom affiché dans les titres |
+| `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | Code de vérification Google Search Console (balise meta) |
+| `NEXT_PUBLIC_ADSENSE_CLIENT` | Identifiant éditeur AdSense (`ca-pub-…`) ; vide = aucune publicité, aucun cookie |
+| `NEXT_PUBLIC_ADSENSE_SLOT_INARTICLE`, `NEXT_PUBLIC_ADSENSE_SLOT_FOOTER` | Blocs d'annonces AdSense |
+| `LEGAL_EDITOR_NAME`, `LEGAL_EDITOR_CONTACT`, `LEGAL_PUBLICATION_DIRECTOR` | Mentions légales (LCEN) |
+| `NPM_CONFIG_INCLUDE=dev` | Installe les outils de build même si `NODE_ENV=production` |
+
+Les variables `NEXT_PUBLIC_*` sont intégrées au build : tout changement nécessite un redéploiement.
