@@ -18,8 +18,8 @@
   },
   "dependencies": {
     "better-sqlite3": "^12.4.1",
-    "drizzle-orm": "^0.44.5",
-    "next": "^15.5.4",
+    "drizzle-orm": "^0.45.4",
+    "next": "^15.5.31",
     "pdfjs-dist": "^4.10.38",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
