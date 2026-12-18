@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { AdSlot } from "@/components/Ads";
 import Link from "next/link";
 import { Timeline, type TLEvent } from "@/components/Timeline";
 
@@ -28,6 +30,8 @@ const EVENTS: TLEvent[] = [
   { year: 2024, title: "La liberté de recourir à l'IVG inscrite dans la Constitution", detail: "Révision constitutionnelle du 4 mars 2024 (Congrès).", period: "Ve République" },
 ];
 
+export const metadata: Metadata = { title: "Frise chronologique de l'examen civique : les dates à retenir", description: "Les dates clés de l'histoire de France à connaître pour l'examen civique, de 1789 à aujourd'hui, avec un quiz des dates.", alternates: { canonical: '/apprendre/frise' } };
+
 export default function Page() {
   return (
     <div className="space-y-4">
@@ -35,6 +39,7 @@ export default function Page() {
       <h1 className="text-2xl font-bold">Frise chronologique</h1>
       <p className="text-sm text-muted">Repères listés par le référentiel de l&apos;examen (arrêté du 10 octobre 2025, annexe I) et les fiches officielles. Cliquez sur une date pour le détail.</p>
       <Timeline events={EVENTS} />
+      <AdSlot kind="footer" />
     </div>
   );
 }

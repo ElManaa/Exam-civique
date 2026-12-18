@@ -1,112 +1,78 @@
 import Link from "next/link";
-import { getDb } from "@/db/client";
-import { currentExamType } from "@/lib/exam-type";
-import { dashboard } from "@/lib/repo";
-import { examLabel } from "@/lib/constants";
-import { Stat, Bar, Readiness } from "@/components/Stats";
+import { HomeDashboard } from "@/components/Dashboard";
+import { AdSlot } from "@/components/Ads";
+import { contentStats } from "@/lib/server-data";
+import { THEMES } from "@/lib/constants";
 
-export const dynamic = "force-dynamic";
-
-export default async function Home() {
-  const exam = await currentExamType();
-  const d = dashboard(getDb(), exam);
-  const pct = (x: number | null) => (x === null ? "—" : `${Math.round(x * 100)} %`);
+export default function Home() {
+  const s = contentStats();
   return (
-    <div className="space-y-6">
-      <section className="card p-5 sm:p-6">
-        <p className="text-sm text-muted">Mention sélectionnée</p>
-        <h1 className="text-2xl sm:text-3xl font-bold">{examLabel(exam)}</h1>
-        <p className="mt-2 text-muted">
-          <strong className="text-text">{d.officialStudied} / {d.officialTotal}</strong> questions officielles de connaissance étudiées ({pct(d.coverage)} de la banque officielle).
+    <div className="space-y-8">
+      <section className="space-y-3">
+        <h1 className="text-3xl sm:text-4xl font-extrabold leading-tight">
+          Examen civique 2026 : <span className="text-bleu">entraînez-vous gratuitement</span> sur les questions officielles
+        </h1>
+        <p className="text-lg text-muted max-w-3xl">
+          Les {s.unique} questions de connaissance publiées par le ministère de l&apos;Intérieur pour la carte de résident ({s.perExam.CR}), la carte de séjour pluriannuelle ({s.perExam.CSP}) et la naturalisation ({s.perExam.NAT}), en QCM avec la réponse expliquée, une astuce pour la retenir et des examens blancs de 40 questions en 45 minutes.
         </p>
-        <div className="mt-3 h-3 rounded-full bg-surface-2 overflow-hidden" aria-hidden>
-          <div className="h-full bg-bleu" style={{ width: `${d.coverage * 100}%` }} />
-        </div>
-        <div className="mt-5 flex flex-wrap gap-2">
-          <Link href="/entrainement?mode=libre" className="btn btn-primary" data-testid="start-practice">▶ Commencer l&apos;entraînement</Link>
-          <Link href="/examen" className="btn btn-danger">⏱ Examen blanc</Link>
-          {d.due > 0 && <Link href="/entrainement?mode=revision" className="btn btn-ghost">🧠 {d.due} révision(s) prévue(s)</Link>}
-          {d.errors > 0 && <Link href="/entrainement?mode=erreurs" className="btn btn-ghost">🔁 Réviser mes erreurs ({d.errors})</Link>}
-        </div>
+        <ul className="flex flex-wrap gap-2 text-sm">
+          <li className="chip bg-ok-soft text-ok !text-sm">✔ 100 % gratuit</li>
+          <li className="chip bg-bleu-soft text-bleu !text-sm">✔ Sans inscription</li>
+          <li className="chip bg-surface-2 !text-sm">✔ Progression gardée dans votre navigateur</li>
+        </ul>
       </section>
 
-      <section className="grid gap-3 grid-cols-2 sm:grid-cols-4">
-        <Stat label="Taux de réussite" value={pct(d.successRate)} sub={`${d.answers} réponses`} />
-        <Stat label="Maîtrisées" value={String(d.mastery.mastered)} sub="questions officielles" tone="ok" />
-        <Stat label="Fragiles" value={String(d.mastery.fragile)} sub="à consolider" tone="warn" />
-        <Stat label="Non étudiées" value={String(d.mastery.unknown)} sub="jamais vues" />
+      <HomeDashboard />
+
+      <section className="grid gap-3 sm:grid-cols-3" aria-label="Préparer selon votre démarche">
+        {[
+          ["/examen-civique/carte-de-resident", "Examen civique carte de résident", `${s.perExam.CR} questions officielles`],
+          ["/examen-civique/carte-de-sejour-pluriannuelle", "Examen civique carte de séjour pluriannuelle", `${s.perExam.CSP} questions officielles`],
+          ["/examen-civique/naturalisation", "Examen civique naturalisation", `${s.perExam.NAT} questions officielles`],
+        ].map(([href, t, d]) => (
+          <Link key={href} href={href} className="card p-5 hover:border-bleu">
+            <h2 className="font-semibold">{t}</h2>
+            <p className="text-sm text-muted mt-1">{d} — liste complète avec réponses</p>
+          </Link>
+        ))}
       </section>
 
-      <div className="grid gap-4 md:grid-cols-2">
-        <section className="card p-5">
-          <h2 className="font-semibold mb-3">Préparation à l&apos;examen</h2>
-          <Readiness r={d.readiness} />
-        </section>
-        <section className="card p-5">
-          <h2 className="font-semibold mb-3">Stratégie du jour</h2>
-          <ul className="space-y-2 text-sm list-disc pl-5">
-            {d.strategy.map((s) => <li key={s}>{s}</li>)}
-          </ul>
-          <h3 className="font-semibold mt-5 mb-2">Derniers examens blancs</h3>
-          {d.exams.length === 0 ? (
-            <p className="text-sm text-muted">Aucun examen blanc terminé.</p>
-          ) : (
-            <ul className="flex flex-wrap gap-2">
-              {d.exams.slice(0, 5).map((e) => (
-                <li key={e.id}>
-                  <Link href={`/examen/${e.id}`} className={`chip !text-sm ${e.passed ? "bg-ok-soft text-ok" : "bg-rouge-soft text-rouge"}`}>{e.score}/{e.total}</Link>
-                </li>
-              ))}
-            </ul>
-          )}
-        </section>
-      </div>
-
-      <section className="card p-5">
-        <h2 className="font-semibold mb-3">Réussite par thème</h2>
-        <div className="space-y-3">
-          {d.byTheme.map((t) => (
-            <div key={t.slug}>
-              <div className="flex justify-between text-sm">
-                <Link className="hover:underline" href={`/entrainement?mode=libre&theme=${t.slug}`}>{t.theme}</Link>
-                <span className="text-muted">{t.rate === null ? "—" : `${Math.round(t.rate * 100)} %`} · {t.answered} rép.</span>
-              </div>
-              <Bar value={t.rate ?? 0} />
-            </div>
-          ))}
-        </div>
-        {d.weakest.length > 0 && <p className="mt-3 text-sm">Thèmes les plus faibles : <strong>{d.weakest.map((w) => w.theme).join(", ")}</strong></p>}
-      </section>
-
-      <section className="card p-5">
-        <h2 className="font-semibold mb-3">Activité des 14 derniers jours</h2>
-        <Activity days={d.days} />
-      </section>
-
-      {d.needsReview > 0 && (
-        <p className="text-xs text-muted">
-          {d.needsReview} question(s) de cette mention ont une réponse marquée « à confirmer » : elles restent disponibles à l&apos;entraînement avec un avertissement, mais sont exclues des examens blancs. <Link className="underline" href="/sources#a-confirmer">Voir la liste</Link>.
+      <section className="card p-5 sm:p-6 space-y-3">
+        <h2 className="text-xl font-bold">Comment se passe l&apos;examen civique ?</h2>
+        <p>
+          Depuis le 1er janvier 2026, l&apos;examen civique est obligatoire pour obtenir une première carte de séjour pluriannuelle, une carte de résident ou la nationalité française. C&apos;est un QCM de <strong>40 questions en 45 minutes</strong>, sur tablette ou ordinateur : 28 questions de connaissance et 12 mises en situation. Il faut <strong>32 bonnes réponses</strong> (80 %) pour réussir.
         </p>
-      )}
-    </div>
-  );
-}
+        <p>
+          Les questions portent sur cinq thèmes : {THEMES.map((t) => t.name.toLowerCase()).join(", ")}. Notre <Link className="underline text-bleu" href="/examen-civique">guide complet de l&apos;examen civique</Link> détaille la répartition officielle des questions et les conseils pour réussir.
+        </p>
+      </section>
 
-function Activity({ days }: { days: { day: string; n: number; ok: number }[] }) {
-  const map = new Map(days.map((d) => [d.day, d]));
-  const list = Array.from({ length: 14 }, (_, i) => {
-    const d = new Date(Date.now() - (13 - i) * 86400000).toISOString().slice(0, 10);
-    return { day: d, n: map.get(d)?.n ?? 0 };
-  });
-  const max = Math.max(1, ...list.map((d) => d.n));
-  return (
-    <div className="flex items-end gap-1 h-24" role="img" aria-label="Nombre de réponses par jour sur 14 jours">
-      {list.map((d) => (
-        <div key={d.day} className="flex-1 flex flex-col items-center justify-end h-full" title={`${d.day} : ${d.n} réponse(s)`}>
-          <div className="w-full rounded-t bg-bleu" style={{ height: `${(d.n / max) * 100}%`, minHeight: d.n ? 3 : 0 }} />
-          <span className="text-[10px] text-muted mt-1">{d.day.slice(8)}</span>
-        </div>
-      ))}
+      <AdSlot kind="inArticle" />
+
+      <section className="grid gap-3 sm:grid-cols-2">
+        {[
+          ["🎯 Entraînement libre", "Une question, quatre réponses, la correction tout de suite avec une explication et une astuce mémoire.", "/entrainement"],
+          ["⏱ Examen blanc", "40 questions, 45 minutes, la vraie répartition par thème et le verdict RÉUSSI / NON RÉUSSI.", "/examen"],
+          ["🧠 Révision intelligente", "Les questions ratées reviennent plus tôt, celles que vous maîtrisez s'espacent (répétition espacée).", "/entrainement?mode=revision"],
+          ["📚 Apprendre", "Frise chronologique, institutions, laïcité, Union européenne : les notions clés à connaître.", "/apprendre"],
+        ].map(([t, d, href]) => (
+          <Link key={t} href={href} className="card p-5 hover:border-bleu">
+            <h2 className="font-semibold">{t}</h2>
+            <p className="text-sm text-muted mt-1">{d}</p>
+          </Link>
+        ))}
+      </section>
+
+      <section className="card p-5 sm:p-6 space-y-2">
+        <h2 className="text-xl font-bold">Questions fréquentes</h2>
+        <h3 className="font-semibold pt-2">Les questions sont-elles les vraies questions de l&apos;examen ?</h3>
+        <p className="text-sm">Les questions de connaissance sont celles des listes officielles publiées par le ministère de l&apos;Intérieur, avec leur libellé exact. Les mises en situation officielles ne sont pas publiées : nous proposons des exercices reconstitués, clairement signalés.</p>
+        <h3 className="font-semibold pt-2">Faut-il créer un compte ?</h3>
+        <p className="text-sm">Non. Tout fonctionne sans inscription et votre progression reste dans votre navigateur. Vous pouvez l&apos;exporter ou l&apos;effacer à tout moment depuis vos statistiques.</p>
+        <h3 className="font-semibold pt-2">Ce site est-il officiel ?</h3>
+        <p className="text-sm">Non, c&apos;est un site indépendant et gratuit, financé par la publicité. Les sources officielles sont citées pour chaque question.</p>
+        <Link className="text-sm underline text-bleu" href="/examen-civique#faq">Toutes les questions fréquentes →</Link>
+      </section>
     </div>
   );
 }

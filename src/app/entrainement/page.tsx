@@ -1,11 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
-import { currentExamType } from "@/lib/exam-type";
-import { PracticeRunner } from "@/components/PracticeRunner";
-import { THEMES, examLabel, themeBySlug } from "@/lib/constants";
-import { dashboard } from "@/lib/repo";
-import { getDb } from "@/db/client";
+import { THEMES, themeBySlug } from "@/lib/constants";
+import { TrainingRunner, TrainingCounts } from "@/components/Training";
 
-export const dynamic = "force-dynamic";
+export const metadata: Metadata = {
+  title: "QCM examen civique gratuit : entraînement avec correction",
+  description: "Entraînez-vous à l'examen civique avec les questions officielles en QCM : correction immédiate, explication, astuce mémoire, révision des erreurs et séries rapides de 5 à 40 questions.",
+  alternates: { canonical: "/entrainement" },
+};
 
 const MODES: Record<string, { title: string; desc: string; empty: string }> = {
   libre: { title: "Entraînement libre", desc: "Questions variées, correction immédiate. Priorité aux questions à revoir et jamais vues.", empty: "Aucune question disponible." },
@@ -18,42 +20,38 @@ const MODES: Record<string, { title: string; desc: string; empty: string }> = {
 
 export default async function Page({ searchParams }: { searchParams: Promise<Record<string, string | undefined>> }) {
   const sp = await searchParams;
-  const exam = await currentExamType();
   const mode = sp.mode && MODES[sp.mode] ? sp.mode : undefined;
   const theme = sp.theme && themeBySlug(sp.theme) ? sp.theme : undefined;
   if (mode) {
-    const n = mode === "rapide" ? [5, 10, 20, 40].find((x) => String(x) === sp.n) ?? 10 : undefined;
+    const n = mode === "rapide" ? ([5, 10, 20, 40].find((x) => String(x) === sp.n) ?? 10) : undefined;
     return (
       <div className="space-y-4">
         <div>
-          <Link href="/entrainement" className="text-sm text-muted underline">← Modes d&apos;entraînement</Link>
+          <Link href="/entrainement" className="text-sm text-muted underline">
+            ← Modes d&apos;entraînement
+          </Link>
           <h1 className="text-2xl font-bold mt-1">
             {MODES[mode].title}
             {theme ? ` — ${themeBySlug(theme)!.short}` : ""}
           </h1>
-          <p className="text-muted text-sm">{MODES[mode].desc} · Mention : {examLabel(exam)}</p>
+          <p className="text-muted text-sm">{MODES[mode].desc}</p>
         </div>
-        <PracticeRunner key={`${exam}-${mode}-${theme}-${n}`} exam={exam} mode={mode} theme={theme} limit={n} askConfidence={sp.confiance === "1"} emptyMessage={MODES[mode].empty} />
+        <TrainingRunner mode={mode} theme={theme ? themeBySlug(theme)!.name : undefined} limit={n} askConfidence={sp.confiance === "1"} emptyMessage={MODES[mode].empty} />
       </div>
     );
   }
-  const d = dashboard(getDb(), exam);
   return (
     <div className="space-y-6">
-      <h1 className="text-2xl font-bold">S&apos;entraîner — {examLabel(exam)}</h1>
-      <div className="grid gap-3 sm:grid-cols-2">
-        <ModeCard href="/entrainement?mode=libre" title="🎯 Entraînement libre" desc={MODES.libre.desc} />
-        <ModeCard href="/entrainement?mode=revision" title={`🧠 Révision intelligente (${d.due} à revoir)`} desc={MODES.revision.desc} />
-        <ModeCard href="/entrainement?mode=erreurs" title={`🔁 Réviser mes erreurs (${d.errors})`} desc={MODES.erreurs.desc} />
-        <ModeCard href="/entrainement?mode=difficiles" title="🧗 Questions difficiles" desc={MODES.difficiles.desc} />
-        <ModeCard href="/entrainement?mode=situations" title="🧩 Mises en situation" desc={MODES.situations.desc} />
-        <ModeCard href="/entrainement?mode=libre&confiance=1" title="🎚️ Libre avec confiance déclarée" desc="Indiquez « Sûr / Hésitant / Au hasard » : une bonne réponse devinée ne compte pas comme acquise." />
-      </div>
+      <h1 className="text-2xl font-bold">QCM d&apos;entraînement à l&apos;examen civique</h1>
+      <p className="text-muted">Choisissez un mode. Chaque réponse est corrigée immédiatement, avec l&apos;explication et une astuce pour la retenir.</p>
+      <TrainingCounts />
       <section className="card p-5">
         <h2 className="font-semibold mb-3">⚡ Révision rapide</h2>
         <div className="flex flex-wrap gap-2">
           {[5, 10, 20, 40].map((n) => (
-            <Link key={n} className="btn btn-ghost" href={`/entrainement?mode=rapide&n=${n}`}>{n} questions</Link>
+            <Link key={n} className="btn btn-ghost" href={`/entrainement?mode=rapide&n=${n}`}>
+              {n} questions
+            </Link>
           ))}
         </div>
       </section>
@@ -68,14 +66,5 @@ export default async function Page({ searchParams }: { searchParams: Promise<Rec
         </div>
       </section>
     </div>
-  );
-}
-
-function ModeCard({ href, title, desc }: { href: string; title: string; desc: string }) {
-  return (
-    <Link href={href} className="card p-5 hover:border-bleu transition block">
-      <p className="font-semibold">{title}</p>
-      <p className="text-sm text-muted mt-1">{desc}</p>
-    </Link>
   );
 }

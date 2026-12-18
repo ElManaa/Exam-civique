@@ -1,6 +1,10 @@
+import type { Metadata } from "next";
+import { AdSlot } from "@/components/Ads";
 import Link from "next/link";
 import { THEMES } from "@/lib/constants";
 import { fiches, THEME_DIRS } from "@/lib/fiches";
+
+export const metadata: Metadata = { title: "Apprendre : fiches de révision de l'examen civique", description: "Fiches de révision par thème, frise chronologique, institutions, laïcité et Union européenne pour préparer l'examen civique.", alternates: { canonical: '/apprendre' } };
 
 export default function Page() {
   const all = fiches();
@@ -23,6 +27,7 @@ export default function Page() {
         <Link href="/apprendre/laicite" className="card p-5 hover:border-bleu"><p className="font-semibold">⚖️ La laïcité en pratique</p><p className="text-sm text-muted">Agents, usagers, école, entreprise, rue : qui peut quoi.</p></Link>
         <Link href="/apprendre/europe" className="card p-5 hover:border-bleu"><p className="font-semibold">🇪🇺 L&apos;Union européenne</p><p className="text-sm text-muted">Étapes, symboles, institutions et sièges.</p></Link>
       </div>
+      <AdSlot kind="footer" />
     </div>
   );
 }

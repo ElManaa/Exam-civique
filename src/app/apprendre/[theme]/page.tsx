@@ -1,7 +1,15 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { themeBySlug } from "@/lib/constants";
+import { THEMES, themeBySlug } from "@/lib/constants";
 import { fiches, sectionLabel, THEME_DIRS } from "@/lib/fiches";
+
+export const dynamicParams = false;
+export const generateStaticParams = () => THEMES.map((t) => ({ theme: t.slug }));
+
+export async function generateMetadata({ params }: { params: Promise<{ theme: string }> }) {
+  const t = themeBySlug((await params).theme);
+  return t ? { title: `${t.name} : fiches de révision`, description: `Fiches de révision et questions officielles du thème « ${t.name} » de l'examen civique.`, alternates: { canonical: `/apprendre/${t.slug}` } } : {};
+}
 
 export default async function Page({ params }: { params: Promise<{ theme: string }> }) {
   const { theme } = await params;

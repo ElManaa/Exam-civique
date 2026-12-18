@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { AdSlot } from "@/components/Ads";
 import Link from "next/link";
 
 const INST = [
@@ -8,6 +10,8 @@ const INST = [
   ["Cour de justice de l'UE", "Luxembourg", "Veille à l'application du droit européen"],
   ["Banque centrale européenne", "Francfort", "Gère l'euro et la politique monétaire"],
 ];
+
+export const metadata: Metadata = { title: "L'Union européenne pour l'examen civique : dates, symboles, institutions", description: "Étapes de la construction européenne, symboles de l'UE, institutions et sièges : l'essentiel à retenir pour l'examen civique.", alternates: { canonical: '/apprendre/europe' } };
 
 export default function Page() {
   return (
@@ -34,6 +38,7 @@ export default function Page() {
         </table>
       </div>
       <p className="text-xs text-muted">Sources : fiches officielles « Institutions européennes » et « La construction européenne » (formation-civique.interieur.gouv.fr).</p>
+      <AdSlot kind="footer" />
     </div>
   );
 }

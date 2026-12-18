@@ -40,6 +40,18 @@ export function shuffle<T>(arr: T[], rnd: () => number = Math.random): T[] {
   return a;
 }
 
+/** Mélange déterministe (même graine → même ordre), pour un ordre de réponses stable dans un examen. */
+export function seededShuffle<T>(arr: T[], seed: string): T[] {
+  let h = 2166136261;
+  for (const c of seed) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
+  const rnd = () => {
+    h = Math.imul(h ^ (h >>> 15), 2246822507);
+    h = Math.imul(h ^ (h >>> 13), 3266489909);
+    return ((h ^= h >>> 16) >>> 0) / 4294967296;
+  };
+  return shuffle(arr, rnd);
+}
+
 /**
  * Tire les questions de chaque notion. `avoid` = questions des derniers examens,
  * utilisées seulement si le vivier est insuffisant (variété entre tentatives).

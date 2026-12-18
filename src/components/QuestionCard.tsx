@@ -1,11 +1,16 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
-import type { Correction, QuestionView } from "@/lib/repo";
-import { TYPE_LABELS, examLabel } from "@/lib/constants";
+import Link from "next/link";
+import { useEffect, useMemo, useRef, useState } from "react";
+import type { Correction, QData } from "@/lib/types";
+import { correctionFor, viewFor } from "@/lib/types";
+import { TYPE_LABELS, examLabel, type ExamType } from "@/lib/constants";
+import { recordAnswer } from "@/lib/local-store";
+import { shuffle } from "@/lib/exam";
 
 const LETTERS = ["A", "B", "C", "D"];
 
-export function TypeBadge({ q }: { q: Pick<QuestionView, "type" | "confidence" | "examTypes"> }) {
+export function TypeBadge({ q }: { q: Pick<QData, "type" | "confidence" | "exams"> }) {
+  const exams = Object.keys(q.exams);
   return (
     <div className="flex flex-wrap gap-1.5">
       <span className={`chip ${q.type === "official_knowledge" ? "bg-bleu-soft text-bleu" : "bg-warn-soft text-warn"}`}>
@@ -13,8 +18,8 @@ export function TypeBadge({ q }: { q: Pick<QuestionView, "type" | "confidence" |
         {TYPE_LABELS[q.type]}
       </span>
       {q.confidence === "needs_review" && <span className="chip bg-warn-soft text-warn">Réponse à confirmer — hors examens blancs</span>}
-      {q.type === "official_knowledge" && q.examTypes.length > 1 && (
-        <span className="chip bg-surface-2 text-muted" title="Question présente dans plusieurs listes officielles">Commune : {q.examTypes.map(examLabel).join(" · ")}</span>
+      {q.type === "official_knowledge" && exams.length > 1 && (
+        <span className="chip bg-surface-2 text-muted" title="Question présente dans plusieurs listes officielles">Commune : {exams.map(examLabel).join(" · ")}</span>
       )}
     </div>
   );
@@ -55,10 +60,7 @@ export function CorrectionPanel({ c }: { c: Correction }) {
   );
 }
 
-/**
- * Affiche une question, envoie la réponse à /api/answer et montre la correction.
- * `askConfidence` : demande « Sûr / Hésitant / Au hasard » avant de valider.
- */
+/** Affiche une question, corrige dans le navigateur et enregistre la réponse localement. */
 export function QuestionCard({
   q,
   exam,
@@ -68,8 +70,8 @@ export function QuestionCard({
   askConfidence = false,
   header,
 }: {
-  q: QuestionView;
-  exam: string;
+  q: QData;
+  exam: ExamType;
   mode: string;
   onAnswered?: (c: Correction) => void;
   onNext?: () => void;
@@ -79,9 +81,10 @@ export function QuestionCard({
   const [chosen, setChosen] = useState<string | null>(null);
   const [confidence, setConfidence] = useState<number | null>(null);
   const [correction, setCorrection] = useState<Correction | null>(null);
-  const [busy, setBusy] = useState(false);
   const t0 = useRef(Date.now());
   const nextRef = useRef<HTMLButtonElement>(null);
+  const choices = useMemo(() => shuffle(q.choices), [q.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  const { text, theme } = viewFor(q, exam);
 
   useEffect(() => {
     setChosen(null);
@@ -93,24 +96,18 @@ export function QuestionCard({
     if (correction) nextRef.current?.focus();
   }, [correction]);
 
-  async function submit(choiceId: string | null) {
-    if (busy || correction) return;
-    setBusy(true);
-    const r = await fetch("/api/answer", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ questionId: q.id, exam, mode, choiceId, responseMs: Date.now() - t0.current, confidence }),
-    });
-    const c = (await r.json()) as Correction;
+  function submit(choiceId: string | null) {
+    if (correction) return;
+    const c = correctionFor(q, choiceId);
     setCorrection(c);
-    setBusy(false);
+    recordAnswer({ id: q.id, difficulty: q.difficulty, type: q.type, theme, notion: q.exams[exam]?.notion ?? q.notion }, exam, mode, c.correct, { ms: Date.now() - t0.current, confidence });
     onAnswered?.(c);
   }
 
   function pick(id: string) {
     if (correction) return;
     setChosen(id);
-    if (!askConfidence) void submit(id);
+    if (!askConfidence) submit(id);
   }
 
   return (
@@ -119,14 +116,14 @@ export function QuestionCard({
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
         <TypeBadge q={q} />
         <span className="text-xs text-muted">
-          {q.theme} · {q.subcategory}
+          {theme} · {q.subcategory}
         </span>
       </div>
       <h2 id={`q-${q.id}`} className="text-xl sm:text-2xl font-semibold leading-snug">
-        {q.text}
+        {text}
       </h2>
       <ol className="mt-5 grid gap-3" role="list">
-        {q.choices.map((ch, i) => {
+        {choices.map((ch, i) => {
           const isCorrect = correction && ch.id === correction.correctChoiceId;
           const isWrongChosen = correction && ch.id === chosen && !correction.correct;
           const cls = isCorrect
@@ -141,7 +138,7 @@ export function QuestionCard({
               <button
                 type="button"
                 data-testid="choice"
-                disabled={!!correction || busy}
+                disabled={!!correction}
                 onClick={() => pick(ch.id)}
                 className={`w-full text-left rounded-xl border-2 px-4 py-3.5 flex gap-3 items-start transition ${cls}`}
                 aria-pressed={chosen === ch.id}
@@ -166,7 +163,7 @@ export function QuestionCard({
               {l}
             </button>
           ))}
-          <button type="button" className="btn btn-primary ml-auto" disabled={!chosen || busy} onClick={() => submit(chosen)}>
+          <button type="button" className="btn btn-primary ml-auto" disabled={!chosen} onClick={() => submit(chosen)}>
             Valider
           </button>
         </div>
@@ -174,7 +171,7 @@ export function QuestionCard({
 
       {!correction && (
         <div className="mt-3 text-right">
-          <button type="button" className="text-sm text-muted underline" onClick={() => submit(null)} disabled={busy}>
+          <button type="button" className="text-sm text-muted underline" onClick={() => submit(null)}>
             Je ne sais pas — voir la réponse
           </button>
         </div>
@@ -189,12 +186,20 @@ export function QuestionCard({
         </div>
       )}
       <p className="mt-4 text-xs text-muted">
-        Source de la question :{" "}
+        Source :{" "}
         <a className="underline" href={q.sourceUrl} target="_blank" rel="noreferrer">
           {q.sourceTitle}
         </a>{" "}
         · vérifiée le {q.sourceVerifiedAt.slice(0, 10)}
         {q.reviewReason ? ` · ${q.reviewReason}` : ""}
+        {q.slug && (
+          <>
+            {" "}·{" "}
+            <Link className="underline" href={`/questions/${q.slug}`}>
+              fiche de la question
+            </Link>
+          </>
+        )}
       </p>
     </article>
   );

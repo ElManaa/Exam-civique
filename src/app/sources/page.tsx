@@ -1,7 +1,8 @@
+import type { Metadata } from "next";
+import { AdSlot } from "@/components/Ads";
 import { getDb } from "@/db/client";
 import { examLabel } from "@/lib/constants";
 
-export const dynamic = "force-dynamic";
 
 interface SyncReport {
   runAt: string;
@@ -15,6 +16,8 @@ const STATUS: Record<string, string> = {
   success: "✅ Réussie", "partial-offline": "⚠️ Partielle (copie locale utilisée)", partial: "⚠️ Partielle", failed: "❌ Échec", offline: "ℹ️ Hors ligne",
   updated: "mise à jour", unchanged: "inchangée", offline_s: "copie locale", suspicious: "suspecte (non appliquée)",
 };
+
+export const metadata: Metadata = { title: 'Sources officielles et mises à jour des questions', description: "Sources officielles des questions de l'examen civique, dates de vérification et historique des mises à jour.", alternates: { canonical: '/sources' } };
 
 export default function Page() {
   const db = getDb().$client;
@@ -74,6 +77,7 @@ export default function Page() {
         <h2 className="font-semibold mb-2">Questions retirées des listes officielles ({retired.length})</h2>
         {retired.length === 0 ? <p className="text-sm text-muted">Aucune à ce jour.</p> : <ul className="text-sm list-disc pl-5">{retired.map((q) => <li key={q.id}>{q.text}</li>)}</ul>}
       </section>
+      <AdSlot kind="footer" />
     </div>
   );
 }

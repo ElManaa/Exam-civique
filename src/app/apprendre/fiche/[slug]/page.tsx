@@ -1,12 +1,20 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getDb } from "@/db/client";
-import { currentExamType } from "@/lib/exam-type";
+import type { Metadata } from "next";
 import { fiches, sectionLabel, THEME_DIRS } from "@/lib/fiches";
 import { MiniQuiz } from "@/components/MiniQuiz";
-import { shuffle } from "@/lib/exam";
+import { slugs } from "@/lib/server-data";
 
-export const dynamic = "force-dynamic";
+export const dynamicParams = false;
+export const generateStaticParams = () => fiches().map((f) => ({ slug: f.slug }));
+
+/** Texte officiel reproduit : non indexé (contenu dupliqué) et sans publicité. */
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const f = fiches().find((x) => x.slug === decodeURIComponent(slug));
+  return { title: f ? `${f.title} — fiche de révision` : "Fiche", robots: { index: false, follow: true } };
+}
 
 /** Rendu simple du texte extrait (titres « ## », listes « - »). */
 function Body({ text }: { text: string }) {
@@ -24,10 +32,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const { slug } = await params;
   const f = fiches().find((x) => x.slug === decodeURIComponent(slug));
   if (!f) notFound();
-  const exam = await currentExamType();
   const themeSlug = Object.entries(THEME_DIRS).find(([, d]) => d === f.theme)?.[0];
-  const related = getDb().$client.prepare(`SELECT q.id, COALESCE(qe.official_text, q.text) text, q.type FROM questions q LEFT JOIN question_exams qe ON qe.question_id = q.id AND qe.exam_type = ? WHERE q.reference_url = ? AND q.retired = 0 AND q.confidence != 'unverified'`).all(exam, f.url) as { id: string; text: string; type: string }[];
-  const quiz = shuffle(related).slice(0, 5).map((r) => r.id);
+  const related = getDb().$client.prepare(`SELECT q.id, q.text, q.type FROM questions q WHERE q.reference_url = ? AND q.retired = 0 AND q.confidence != 'unverified' ORDER BY q.type, q.id`).all(f.url) as { id: string; text: string; type: string }[];
+  const quiz = related.slice(0, 5).map((r) => r.id);
+  const s = slugs().byId;
   return (
     <article className="space-y-5">
       <Link href={themeSlug ? `/apprendre/${themeSlug}` : "/apprendre"} className="text-sm text-muted underline">← {sectionLabel(f.section)}</Link>
@@ -41,10 +49,10 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       {related.length > 0 && (
         <section className="space-y-3">
           <h2 className="text-xl font-bold">Mini-QCM sur cette fiche</h2>
-          <MiniQuiz ids={quiz} exam={exam} />
+          <MiniQuiz ids={quiz} />
           <details className="card p-4">
             <summary className="cursor-pointer font-medium">{related.length} question(s) liée(s) à cette fiche</summary>
-            <ul className="mt-2 text-sm list-disc pl-5">{related.map((r) => <li key={r.id}>{r.text}{r.type !== "official_knowledge" ? " (mise en situation reconstituée)" : ""}</li>)}</ul>
+            <ul className="mt-2 text-sm list-disc pl-5">{related.map((r) => <li key={r.id}>{s.get(r.id) ? <Link className="underline" href={`/questions/${s.get(r.id)}`}>{r.text}</Link> : r.text}{r.type !== "official_knowledge" ? " (mise en situation reconstituée)" : ""}</li>)}</ul>
           </details>
         </section>
       )}

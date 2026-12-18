@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { AdSlot } from "@/components/Ads";
 import Link from "next/link";
 
 const ROWS = [
@@ -13,6 +15,8 @@ const ROWS = [
   ["Région (18)", "Collectivité", "Conseil régional élu", "6 ans", "—", "Lycées, transports régionaux (TER), développement économique"],
   ["Préfet", "Représentant de l'État", "Nommé par décret", "—", "Préfecture", "Représente l'État dans le département ; titres de séjour, sécurité"],
 ];
+
+export const metadata: Metadata = { title: "Institutions françaises : tableau comparatif pour l'examen civique", description: 'Président, Gouvernement, Parlement, Conseil constitutionnel, collectivités : qui fait quoi, élu comment et pour combien de temps.', alternates: { canonical: '/apprendre/institutions' } };
 
 export default function Page() {
   return (
@@ -36,6 +40,7 @@ export default function Page() {
         <p><strong>Collectivités et écoles :</strong> commune → école ; département → collège ; région → lycée (de la plus petite à la plus grande).</p>
         <p className="text-muted">Sources : Constitution de 1958 (Légifrance) et fiches officielles « Système institutionnel et politique ».</p>
       </div>
+      <AdSlot kind="footer" />
     </div>
   );
 }

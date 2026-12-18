@@ -25,3 +25,12 @@ export const TYPE_LABELS: Record<string, string> = {
   practice_scenario: "Mise en situation — exercice reconstitué (non officiel)",
   community_report: "Signalement de candidat (non vérifié)",
 };
+
+/** Pages SEO par mention */
+export const MENTION_SLUGS: { slug: string; code: ExamType; title: string; level: string; who: string }[] = [
+  { slug: "carte-de-resident", code: "CR", title: "carte de résident", level: "B1", who: "les personnes qui demandent une première carte de résident (10 ans)" },
+  { slug: "carte-de-sejour-pluriannuelle", code: "CSP", title: "carte de séjour pluriannuelle", level: "A2", who: "les personnes qui demandent une première carte de séjour pluriannuelle" },
+  { slug: "naturalisation", code: "NAT", title: "naturalisation", level: "B2", who: "les personnes qui demandent la nationalité française par décret (naturalisation ou réintégration)" },
+];
+export const mentionBySlug = (s: string) => MENTION_SLUGS.find((m) => m.slug === s);
+export const mentionByCode = (c: string) => MENTION_SLUGS.find((m) => m.code === c);

@@ -1,3 +1,5 @@
+import type { Metadata } from "next";
+import { AdSlot } from "@/components/Ads";
 import Link from "next/link";
 
 const ROWS: [string, string, string][] = [
@@ -9,6 +11,8 @@ const ROWS: [string, string, string][] = [
   ["Personne dans l'espace public (rue, transports, commerces)", "Libre de manifester sa religion ; dissimulation du visage interdite ; prosélytisme sans contrainte autorisé", "Loi de 2010 sur la dissimulation du visage"],
   ["L'État", "Ne reconnaît, ne salarie ni ne subventionne aucun culte ; protège la liberté de culte ; aucun emblème religieux sur les bâtiments publics", "Loi de 1905, articles 1, 2 et 28"],
 ];
+
+export const metadata: Metadata = { title: 'La laïcité expliquée simplement : agents, usagers, école, travail', description: "La laïcité en pratique pour l'examen civique : ce qui est permis ou interdit à l'école, au travail, dans les services publics et dans la rue.", alternates: { canonical: '/apprendre/laicite' } };
 
 export default function Page() {
   return (
@@ -29,6 +33,7 @@ export default function Page() {
         <Link className="btn btn-primary" href="/entrainement?mode=situations">S&apos;entraîner sur les mises en situation</Link>
         <Link className="btn btn-ghost" href="/apprendre/principes">Fiches officielles « Laïcité »</Link>
       </div>
+      <AdSlot kind="footer" />
     </div>
   );
 }

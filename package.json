@@ -4,16 +4,17 @@
   "private": true,
   "description": "Plateforme personnelle de préparation à l'examen civique français (CR, CSP, Naturalisation). Non affiliée à l'État.",
   "scripts": {
-    "dev": "next dev -p 3000",
-    "build": "next build",
-    "start": "next start -p 3000",
+    "dev": "next dev",
+    "build": "npm run db:seed && next build",
+    "start": "next start",
     "db:seed": "tsx scripts/seed.ts",
     "sync:official": "tsx scripts/sync-official.ts",
     "validate": "tsx scripts/validate-content.ts",
     "coverage:report": "tsx scripts/coverage-report.ts",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "setup": "npm run validate && npm run db:seed"
+    "setup": "npm run validate && npm run db:seed",
+    "build:check": "npm run validate && npm run build"
   },
   "dependencies": {
     "better-sqlite3": "^12.4.1",
@@ -37,5 +38,8 @@
     "typescript": "^5.9.2",
     "vitest": "^3.2.4"
   },
-  "type": "module"
+  "type": "module",
+  "engines": {
+    "node": ">=20 <25"
+  }
 }

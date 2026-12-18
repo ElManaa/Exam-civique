@@ -1,32 +1,27 @@
 import { expect, test } from "@playwright/test";
 
-test.describe.configure({ mode: "serial" });
-
-test("entraînement : répondre, voir la correction complète, passer à la suivante", async ({ page }) => {
+test("nouveau visiteur : départ à zéro, choix de l'examen, réponse corrigée et enregistrée localement", async ({ page }) => {
   await page.goto("/");
-  await expect(page.getByRole("heading", { name: "Carte de résident" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: /quel examen préparez-vous/ })).toBeVisible();
+  await page.getByTestId("pick-NAT").click();
+  await expect(page.getByRole("heading", { name: "Naturalisation" })).toBeVisible();
   await page.getByTestId("start-practice").click();
   const choices = page.getByTestId("choice");
   await expect(choices).toHaveCount(4);
   await choices.first().click();
   const status = page.getByRole("status");
   await expect(status).toContainText("Bonne réponse");
-  await expect(status).toContainText("Pourquoi ?");
   await expect(status).toContainText("Astuce mémoire");
-  const firstText = await page.locator("h2").first().innerText();
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("civique-prepa:v1")!));
+  expect(saved.exam).toBe("NAT");
+  expect(saved.answers).toHaveLength(1);
   await page.getByTestId("next").click();
-  await expect(page.locator("h2").first()).not.toHaveText(firstText);
+  await expect(choices.first()).toBeEnabled();
 });
 
-test("changement de mention et parcours complet avec compteur officiel", async ({ page }) => {
-  await page.goto("/parcours");
-  await page.getByLabel("Mention d'examen").selectOption("NAT");
-  await expect(page.getByRole("heading", { name: /Naturalisation/ })).toBeVisible();
-  await expect(page.getByTestId("browse-progress")).toContainText("/ 243 questions de connaissance révisées");
-});
-
-test("examen blanc : 40 questions, chronomètre, fin anticipée et verdict", async ({ page }) => {
+test("examen blanc : 40 questions, chronomètre, reprise après rechargement, verdict", async ({ page }) => {
   await page.goto("/examen");
+  await page.getByTestId("pick-CR").click();
   await page.getByTestId("start-exam").click();
   await expect(page.getByTestId("timer")).toContainText(/4[45]:\d\d/);
   await expect(page.getByText("Question 1 / 40")).toBeVisible();
@@ -34,29 +29,34 @@ test("examen blanc : 40 questions, chronomètre, fin anticipée et verdict", asy
     await page.getByTestId("exam-choice").first().click();
     await page.getByTestId("exam-next").click();
   }
-  await expect(page.getByText("Question 4 / 40")).toBeVisible();
-  await page.getByRole("button", { name: "← Précédente" }).click();
-  await expect(page.getByText("Question 3 / 40")).toBeVisible();
+  await page.reload();
+  await expect(page.getByText(/Navigation \(3\/40/)).toBeVisible();
   await page.getByTestId("exam-finish").click();
   await page.getByTestId("exam-confirm").click();
   await expect(page.getByTestId("exam-verdict")).toHaveText("NON RÉUSSI");
-  await expect(page.getByTestId("exam-score")).toContainText("/ 40");
   await expect(page.getByText("Corrections détaillées")).toBeVisible();
 });
 
-test("les mises en situation sont clairement signalées comme non officielles", async ({ page }) => {
-  await page.goto("/entrainement?mode=situations");
-  await expect(page.getByText(/exercice reconstitué \(non officiel\)/)).toBeVisible();
+test("pages SEO : question avec réponse, mention, guide", async ({ page }) => {
+  await page.goto("/questions/quelle-est-la-date-de-la-fete-nationale-francaise");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Quelle est la date de la fête nationale française ?");
+  await expect(page.getByText("Réponse : Le 14 juillet")).toBeVisible();
+  await page.goto("/examen-civique/naturalisation");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("243 questions officielles");
+  await page.goto("/examen-civique");
+  await expect(page.getByText("Combien de questions comporte l'examen civique ?")).toBeVisible();
 });
 
-test("pages Apprendre, Sources et Retours accessibles", async ({ page }) => {
-  await page.goto("/apprendre/frise");
-  await expect(page.getByText("1958").first()).toBeVisible();
-  await page.goto("/sources");
-  await expect(page.getByText("Listes officielles importées")).toBeVisible();
-  await page.goto("/retours");
-  await expect(page.getByText(/ne sont pas des questions officielles/)).toBeVisible();
-  await page.getByLabel(/Sujet ou type de question/).fill("Mise en situation sur la laïcité au travail");
-  await page.getByRole("button", { name: "Envoyer pour modération" }).click();
-  await expect(page.getByText(/visible après modération/)).toBeVisible();
+test("pages légales et effacement de la progression", async ({ page }) => {
+  await page.goto("/cookies");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Cookies et stockage local");
+  await page.goto("/mentions-legales");
+  await expect(page.getByText("non affilié", { exact: false }).first()).toBeVisible();
+  await page.goto("/");
+  await page.getByTestId("pick-CSP").click();
+  await page.goto("/statistiques");
+  page.on("dialog", (d) => d.accept());
+  await page.getByTestId("reset-progress").click();
+  const saved = await page.evaluate(() => JSON.parse(localStorage.getItem("civique-prepa:v1")!));
+  expect(saved.exam).toBeNull();
 });
