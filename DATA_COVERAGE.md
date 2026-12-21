@@ -1,13 +1,13 @@
 # DATA_COVERAGE — inventaire et couverture des questions
 
-_Généré automatiquement par `npm run coverage:report` le 2026-11-07 (inventaire du 2026-11-07)._
+_Généré automatiquement par `npm run coverage:report` le 2026-12-21 (inventaire du 2026-12-21)._
 
 ## 1. Listes officielles importées
 
 | Mention | Lignes extraites | Questions uniques | Doublons internes | Dernière extraction | Document |
 |---|---:|---:|---|---|---|
-| CR | 209 | 209 | — | 2026-11-07 | https://formation-civique.interieur.gouv.fr/examen-civique/liste-officielle-des-questions-de-connaissance-cr/ |
-| CSP | 191 | 190 | Pour qui l'école est-elle obligatoire ? | 2026-11-07 | https://formation-civique.interieur.gouv.fr/examen-civique/liste-officielle-des-questions-de-connaissance-csp/ |
+| CR | 209 | 209 | — | 2026-12-21 | https://formation-civique.interieur.gouv.fr/examen-civique/liste-officielle-des-questions-de-connaissance-cr/ |
+| CSP | 191 | 190 | Pour qui l'école est-elle obligatoire ? | 2026-12-21 | https://formation-civique.interieur.gouv.fr/examen-civique/liste-officielle-des-questions-de-connaissance-csp/ |
 | NAT | 244 | 243 | Qui peut se présenter aux élections présidentielles ? | 2026-11-07 | https://www.immigration.interieur.gouv.fr/sites/dgef/files/medias/documents/2026-01/examen-civique-naturalisation-questions-de-connaissance-20251212.pdf |
 
 **Questions officielles uniques, toutes mentions : 516.**
